@@ -1,0 +1,201 @@
+/* Reset Dasar & Font */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Montserrat', sans-serif;
+    background-color: #0d0d1a; /* Warna latar belakang gelap */
+    color: white;
+    overflow-x: hidden; /* Mencegah scroll horizontal */
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    position: fixed;
+    top: 0;
+    width: 90%;
+    z-index: 1000;
+    background: rgba(13, 13, 26, 0.5); /* Semi-transparan */
+    backdrop-filter: blur(5px);
+}
+
+.logo {
+    font-size: 1.5em;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 0.9em;
+    opacity: 0.8;
+    transition: opacity 0.3s;
+}
+
+.navbar a:hover {
+    opacity: 1;
+}
+
+.cta-nav {
+    background: none;
+    color: #4b6cb7;
+    border: 1px solid #4b6cb7;
+    padding: 8px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-left: 20px;
+    transition: all 0.3s;
+}
+
+.cta-nav:hover {
+    background: #4b6cb7;
+    color: white;
+}
+
+/* Hero Section */
+.hero-section {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding-left: 10%;
+    overflow: hidden;
+}
+
+/* Latar Belakang Gradien */
+.background-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #0d0d1a 10%, #1c0f4c 50%, #0d0d1a 90%);
+    opacity: 0.8;
+}
+
+/* Grid Overlay untuk Efek 3D */
+.grid-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 200%;
+    height: 200%;
+    background-image: linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+                      linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+    background-size: 40px 40px;
+    
+    /* Transformasi CSS 3D */
+    transform: perspective(600px) rotateX(70deg) translateY(50%); 
+    transform-origin: bottom center;
+    opacity: 0.4;
+    z-index: 5;
+}
+
+/* Canvas untuk Partikel */
+#particle-canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 10;
+}
+
+/* Konten Utama (Teks) */
+.hero-content {
+    position: relative;
+    z-index: 20;
+    max-width: 600px;
+    text-align: left;
+}
+
+.headline {
+    font-size: 4em;
+    font-weight: 900;
+    margin: 0 0 10px 0;
+    line-height: 1.1;
+    text-shadow: 0 0 10px rgba(114, 141, 189, 0.6);
+}
+
+.sub-headline {
+    font-size: 1.2em;
+    font-weight: 400;
+    color: #b0c4de;
+    margin-bottom: 30px;
+}
+
+/* --- CSS UNTUK SOSIAL MEDIA LINKS (Yang membuat ikon besar dan glowing) --- */
+
+/* Wrapper untuk menampung ikon */
+.social-links {
+    margin-top: 40px;
+    display: flex;
+    gap: 30px;
+    justify-content: flex-start; 
+}
+
+/* Gaya Dasar Ikon */
+.social-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 80px; 
+    height: 80px; 
+    font-size: 2.5em; 
+    border-radius: 50%; /* Membuat tombol bulat */
+    color: white;
+    text-decoration: none;
+    transition: all 0.3s ease-in-out;
+    border: 3px solid transparent;
+}
+
+/* Efek Keren: Glowing Instagram (Ungu/Pink) */
+.instagram-icon {
+    background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
+    box-shadow: 0 0 25px rgba(214, 36, 159, 0.8);
+    border-color: #d6249f;
+}
+
+.instagram-icon:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 35px rgba(214, 36, 159, 1);
+}
+
+/* Efek Keren: Glowing TikTok (Neon/Biru Merah) */
+.tiktok-icon {
+    background-color: #000000;
+    position: relative;
+    border-color: #66e0d9; /* Border Biru Neon */
+}
+
+.tiktok-icon i {
+    /* Efek double shadow untuk kesan neon TikTok */
+    text-shadow: 
+        -2px -2px 0 #fe2c55, /* Merah */
+        2px 2px 0 #25f4ee; /* Biru */
+    transition: transform 0.3s;
+}
+
+.tiktok-icon:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 30px rgba(37, 244, 238, 0.9); /* Glowing Biru */
+}
+
+/* Indikator Scroll */
+.scroll-indicator {
+    position: absolute;
+    bottom: 30px;
+    right: 5%;
+    font-size: 0.8em;
+    letter-spacing: 2px;
+    color: #b0c4de;
+    transform: rotate(90deg) translate(0, -100%);
+    transform-origin: top left;
+    opacity: 0.6;
+}
